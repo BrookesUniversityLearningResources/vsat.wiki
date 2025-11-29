@@ -51,7 +51,7 @@ This layered structure is essential for creating a living environment that grows
 
 ## **4. Why This Matters for Education**
 
-At the current VSAT level, contributors learn how to make stories and use media tools.
+With the current VSAT, contributors learn how to make stories and use media tools.
 These are valuable outcomes, but practicing these skills does not directly teach them how to work together, negotiate shared meaning, or coordinate in a group.
 
 Once we introduce the second and third layers:
