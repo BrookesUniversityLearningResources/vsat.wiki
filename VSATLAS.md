@@ -15,7 +15,7 @@ This creates a “display culture,” where readers watch rather than participat
 
 ## **2. The Need for Connection**
 
-In many real-world situations — classrooms, community groups, migrant networks, farming cooperatives — people do not have a vital need to produce display artifacts: they do have a need to understand how their experiences relate to those of others.
+In many real-world situations — community groups, migrant networks, farming cooperatives — people do not have a vital need to produce display artifacts: they do have a need to understand how their experiences relate to those of others.
 
 A set of disconnected stories cannot show these relationships. But linked stories with annotations can!
 
@@ -29,6 +29,7 @@ When connections form, people begin to see:
 A connected set of stories becomes more than a collection —
 it becomes a **world** that people can navigate and learn from.
 
+Even in the more artificial setting of classrooms, students - from school level to post-graduate level - benefit from connecting with each other to become a community.  Examples range from the [5ph1nx](https://peeragogy.org/5ph1nx) project to [Math 5190: Ordinary Differential Equations](https://arxiv.org/abs/cs/0507028).
 
 ## **3. Why a Three-Layer Structure Is Needed**
 
