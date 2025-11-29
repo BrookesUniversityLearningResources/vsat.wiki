@@ -117,7 +117,7 @@ This is the only way the platform can remain alive after the original team moves
 
 Most storytelling platforms produce *artifacts*: completed works that people look at (think: TikTok, Instagram, even Netflix).
 
-With the upgrades sketch above, VSATLAS instead produces *environments*: shared spaces where meaning accumulates through interaction.
+With the upgrades sketched above, VSATLAS instead produces *environments*: shared spaces where meaning accumulates through interaction.
 
 Environments like this:
 
