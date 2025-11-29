@@ -8,7 +8,7 @@ Readers experience each one on its own terms, just as the author wrote it.
 
 This structure teaches contributors valuable media skills, but it also isolates each story.
 Even when many people contribute stories to a project, the stories do not relate to each other.
-They form a collection, not a shared environment.
+They form a collection, not a shared environment.  Contributors at any given time may form a cohort, but not quite a community.
 
 When stories remain isolated, they can be looked at, but they do not shape one another.
 This creates a “display culture,” where readers watch rather than participate, and contributors do not learn how to create things together.
