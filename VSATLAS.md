@@ -15,9 +15,9 @@ This creates a “display culture,” where readers watch rather than participat
 
 ## **2. The Need for Connection**
 
-In many real-world situations — classrooms, community groups, migrant networks, farming cooperatives — people do not simply need to display work:they need to understand how their experiences relate to those of others.
+In many real-world situations — classrooms, community groups, migrant networks, farming cooperatives — people do not have a vital need to produce display artifacts: they do have a need to understand how their experiences relate to those of others.
 
-A set of disconnected stories cannot show these relationships. But linked stories with annotations can.
+A set of disconnected stories cannot show these relationships. But linked stories with annotations can!
 
 When connections form, people begin to see:
 
