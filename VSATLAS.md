@@ -2,7 +2,7 @@
 
 ## **1. VSAT's Limitation**
 
-VSAT, as it exists today, helps people create interactive stories.
+VSAT helps people create interactive stories.
 These stories are complete, self-contained, and indeed, immersive.
 Readers experience each one on its own terms, just as the author wrote it.
 
