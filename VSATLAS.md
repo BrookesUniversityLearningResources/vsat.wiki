@@ -1,6 +1,6 @@
 # **Briefing: Why Develop VSATLAS?**
 
-## **1. The Current Limitation**
+## **1. VSAT's Limitation**
 
 VSAT, as it exists today, helps people create interactive stories.
 These stories are complete, self-contained, and indeed, immersive.
@@ -131,7 +131,11 @@ The experience of participating in such an environment is not really that of con
 This distinction is central:
 the added value of VSATLAS in the relationships that stories make possible.
 
----
+# **9. An associated business case.**
+
+VSATLAS should be offered as open, freely accessible infrastructure, while the specialised practices needed to use it effectively—interpretation, facilitation, and organisational development—are provided as optional professional services. Openness lowers barriers to adoption and lets any organisation begin linking and exploring their stories, but it does not give groups the interpretive frameworks or collaborative skills needed to derive meaningful insight. To address this, VSATLAS should explicitly frame deeper interpretive work as a distinct offering: facilitated workshops, guided analysis, and other narrative-support practices that help communities understand what their linked stories reveal. Interpretation is a skilled activity, and the current team already has expertise in this area, making it a natural extension of the platform.
+
+A similar logic applies to long-term sustainability. A shared story environment becomes more resilient when some members develop into contributors or stewards, but organisations rarely evolve these roles on their own. They need training, onboarding, and clear progression pathways. VSATLAS should therefore offer capacity-building services—training sessions, contributor onboarding, governance workshops—to help organisations cultivate their own internal stewards. This not only strengthens each partner’s use of the tool but also supports the platform’s longevity beyond any single team or grant. Evidence for this approach already exists within the team’s history of organisational work and can be assembled to support future partnerships.
 
 # **Conclusion**
 
