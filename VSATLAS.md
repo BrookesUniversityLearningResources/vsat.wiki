@@ -35,8 +35,8 @@ Even in the more artificial setting of classrooms, students - from school level 
 
 A connected story world must support three distinct layers:
 
-1. **A story viewing layer**, where each story can be read exactly as the author intended.
-   This protects the storyteller’s voice and integrity.  **This layer exists already.**  (I position the features for "authoring stories" at the same layer; you can't have one without the other.)
+1. **A story layer**, where each story can be read exactly as the author intended.
+   This protects the storyteller’s voice and integrity.  **This layer exists already.**  (I position the features for "authoring stories" and "viewing stories" at the same layer; you can't have one without the other.)
 
 2. **An interpretive layer**, where links between stories can be proposed.
    These links might highlight shared themes, similar challenges, or continuities between different lives or projects.
