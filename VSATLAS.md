@@ -131,7 +131,7 @@ The experience of participating in such an environment is not really that of con
 This distinction is central:
 the added value of VSATLAS in the relationships that stories make possible.
 
-# **9. An associated business case.**
+## **9. An associated business case.**
 
 VSATLAS should be offered as open, freely accessible infrastructure, while the specialised practices needed to use it effectively—interpretation, facilitation, and organisational development—are provided as optional professional services. Openness lowers barriers to adoption and lets any organisation begin linking and exploring their stories, but it does not give groups the interpretive frameworks or collaborative skills needed to derive meaningful insight. To address this, VSATLAS should explicitly frame deeper interpretive work as a distinct offering: facilitated workshops, guided analysis, and other narrative-support practices that help communities understand what their linked stories reveal. Interpretation is a skilled activity, and the current team already has expertise in this area, making it a natural extension of the platform.
 
