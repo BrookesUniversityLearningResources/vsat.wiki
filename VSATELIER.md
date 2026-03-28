@@ -14,19 +14,19 @@ The VSATLAS essay (Section 5) argues that communities need to "coordinate action
 
 This gap is not a software problem. It is a facilitation problem, a governance problem, and a learning problem. But software can either obstruct or support it. Currently, the VSATLATARIUM obstructs it — not by doing something wrong, but by stopping at perception. A participant who sees a pattern must leave the constellation, open a separate tool, write an email, schedule a meeting. The insight decays in transit.
 
-The VSATELIER is the design layer that closes this gap: patterns for turning what is seen in the constellation into what is done about it.
+The VSATELIER is the design layer that closes this gap: a way of turning what is seen in the constellation into what is done about it.
 
 ## 3. From Observation to Agenda
 
 The first step is capture. When a participant notices a pattern — three stories linked by causal arcs, an isolated cluster that should be connected, a contrast link that reveals a policy gap — they need a way to say: "this matters, and we should discuss it."
 
-The [cluster-as-agenda](cluster-as-agenda.flexiarg) pattern provides this. A flag gesture (click, point, command — the specific interaction depends on the projection surface) captures the cluster, its constituent stories and links, and a framing question proposed by the flagger. The flag becomes an agenda item visible to stewards.
+The system needs a lightweight way to do this. A flag gesture (click, point, command — the specific interaction depends on the projection surface) captures the cluster, its constituent stories and links, and a framing question proposed by the flagger. The flag becomes an agenda item visible to stewards.
 
 This is deliberately lightweight. It does not require the flagger to write a report or propose a solution. It captures *attention*: something was noticed, and the person who noticed it thinks it deserves collective consideration. The constellation carries the evidence; the flag carries the question.
 
 ## 4. From Agenda to Decision
 
-An agenda item without a deliberation process is a suggestion box. The [session-as-rehearsal](session-as-rehearsal.flexiarg) pattern addresses this by treating each facilitated session as a structured pass through the full cycle: explore the constellation, review flagged patterns, discuss, decide, record.
+An agenda item without a deliberation process is a suggestion box. Each facilitated session should therefore be treated as a structured pass through the full cycle: explore the constellation, review flagged patterns, discuss, decide, record.
 
 Early sessions should be rehearsals — small anthologies, low-stakes questions, explicit debriefs on the *process* of deliberation rather than just its content. This is because the skills involved (reading spatial patterns, articulating connections, translating observations into proposals, negotiating commitments) are not skills that most participants arrive with. They must be practised.
 
@@ -36,7 +36,7 @@ An atelier, after all, is a workshop: a place where craft is learned through doi
 
 When a session produces a decision — fund a programme, change a practice, create a new pilot, connect two previously unlinked stories — that decision should not float free. It should be traceable.
 
-The [decision-provenance](decision-provenance.flexiarg) pattern links each decision record to the agenda flag that prompted it, the stories and arcs that constituted the evidence, the session notes, and the participants who were present. This chain is stored as a first-class object alongside stories and links.
+Each decision record should link back to the agenda flag that prompted it, the stories and arcs that constituted the evidence, the session notes, and the participants who were present. This chain should be stored as a first-class object alongside stories and links.
 
 Provenance matters because decisions made from story constellations are not self-evident. A future steward, a new participant, or a sceptical funder can ask: "why did you decide this?" The provenance chain answers: "because stories A, B, and C showed pattern P, which was flagged by participant X, discussed in session Y, and decided by consensus of group Z."
 
@@ -44,7 +44,7 @@ Without provenance, decisions from collective sense-making look like opinions. W
 
 ## 6. From Decision to Commitment
 
-A decision that no one owns is a wish. The [annotation-as-commitment](annotation-as-commitment.flexiarg) pattern addresses the gap between "we decided" and "someone did."
+A decision that no one owns is a wish. The VSATELIER addresses the gap between "we decided" and "someone did" by letting observations and decisions become commitments.
 
 Any interpretive note or decision record can be promoted to a commitment: an action item with an owner, a deadline, a success criterion, and a link back to its source. Commitments appear in a steward-visible tracker alongside the constellation.
 
@@ -54,7 +54,7 @@ The transition from annotation to commitment is also where trust is built or bro
 
 ## 7. From Action to Return
 
-The deepest pattern in the VSATELIER is the [return loop](return-loop.flexiarg): outcomes of actions re-enter the constellation as new stories.
+The deepest move in the VSATELIER is the return loop: outcomes of actions re-enter the constellation as new stories.
 
 A community acts on a pattern surfaced by the constellation. Something happens — a programme runs, a policy changes, a resource is allocated. That outcome is itself a story: what changed, what surprised, what remains unresolved. When the outcome story enters the constellation as a new node, with arcs linking it to the decision that prompted it, the loop closes.
 
@@ -66,7 +66,7 @@ This is the sense in which the VSATELIER is not a tool but a practice: the retur
 
 Everything described above — flags, agendas, decisions, commitments, return loops — is defined in terms of data structures and interaction contracts, not rendering code. This is deliberate.
 
-The [projection-independence](projection-independence.flexiarg) pattern recognises that the VSATLATARIUM is one surface for these deliberation patterns, but not the only one. The same cycle of flag → discuss → decide → commit → return could operate on:
+The VSATLATARIUM is one surface for this deliberation cycle, but not the only one. The same cycle of flag → discuss → decide → commit → return could operate on:
 
 - **A VR dome**: flag by pointing, decisions appear as glowing nodes
 - **AR glasses**: flag by gaze, decisions pin to a physical wall
@@ -74,15 +74,15 @@ The [projection-independence](projection-independence.flexiarg) pattern recognis
 - **Nelsonian hypertext**: flag by command, decisions appear as typed links in a ZigZag structure
 - **A terminal**: flag by command, decisions appear in a text ledger
 
-The deliberation patterns sit above the projection layer. The VSATLATARIUM flexiargs describe how one projection works. The VSATELIER flexiargs describe what must be true across all of them. A future implementation that replaces the A-Frame dome with AR glasses or a terminal interface inherits the full deliberation vocabulary without rewriting it.
+The deliberation layer sits above the projection layer. A future implementation that replaces the A-Frame dome with AR glasses or a terminal interface should inherit the same deliberation vocabulary without needing to reinvent it.
 
-This is also how the pattern library outlives the hardware. The Quest 2 is already heavy and dated. The Steam Frame redistributes weight. AR glasses eliminate headsets entirely. Nelsonian hypertext eliminates 3D. The deliberation cycle survives all of these transitions because it was never defined in terms of any of them.
+This is also how the design survives hardware turnover. The Quest 2 is already heavy and dated. The Steam Frame redistributes weight. AR glasses eliminate headsets entirely. Nelsonian hypertext eliminates 3D. The deliberation cycle survives all of these transitions because it was never defined in terms of any of them.
 
 ## 9. Why Federation Completes the Picture
 
 A single constellation serves a single community. But many communities face related challenges without knowing it. A migrant story in one installation and a policy story in another may describe the same systemic failure, but neither community sees the connection.
 
-The [federated-cosmoses](federated-cosmoses.flexiarg) pattern addresses this: each installation publishes a summary (story count, cluster structure, link types, anthology list) without exposing raw content. A meta-constellation renders each installation as a single node. Opt-in cross-boundary links allow specific stories to bridge cosmoses when both stewards consent.
+Federation addresses this: each installation publishes a summary (story count, cluster structure, link types, anthology list) without exposing raw content. A meta-constellation renders each installation as a single node. Opt-in cross-boundary links allow specific stories to bridge cosmoses when both stewards consent.
 
 Federation preserves sovereignty — each community owns its data and governance — while enabling the emergent patterns that only appear at scale. This is the digital-library equivalent of inter-library loan: you do not merge the libraries; you create a protocol for sharing what each is willing to share.
 
@@ -106,12 +106,12 @@ Each layer changes what the participant does:
 3. I see our connections.
 4. We act on what we see, and what happens next becomes part of the world.
 
-The VSATELIER does not require the VSATLATARIUM's specific technology. It requires that *some* projection surface makes the constellation inhabitable and patterns flaggable. The VSATLATARIUM is the first such surface. It will not be the last.
+The VSATELIER does not require the VSATLATARIUM's specific technology. It requires that *some* projection surface makes the constellation inhabitable and makes important structures easy to flag. The VSATLATARIUM is the first such surface. It will not be the last.
 
 ## Conclusion
 
 The VSATELIER is needed because seeing patterns is not the same as acting on them. The VSATLATARIUM makes the story world visible; the VSATELIER makes it consequential.
 
-The deliberation cycle — flag, discuss, decide, commit, return — is a practice, not a feature. Software scaffolds it; people perform it. The patterns described here define the minimal structures that any projection surface must support for that practice to take root: a way to capture attention, a way to trace reasoning, a way to own actions, and a way to close the loop.
+The deliberation cycle — flag, discuss, decide, commit, return — is a practice, not a feature. Software scaffolds it; people perform it. The structures described here define the minimal supports that any projection surface must offer for that practice to take root: a way to capture attention, a way to trace reasoning, a way to own actions, and a way to close the loop.
 
 An atelier is a workshop where craft is learned through doing. The VSATELIER is where communities learn to read their own constellations, argue about what they mean, decide what to do, and come back to see what changed. The stories stay at the centre. The technology stays underneath. The practice is what grows.
