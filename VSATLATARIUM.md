@@ -84,7 +84,7 @@ This is the key relationship between the VSATLATARIUM and the VSATELIER (the del
 
 ## 10. How This Relates to the VSATLAS Proposition
 
-The VSATLAS wiki page argues that connected story worlds need three layers (story, interpretive, stewardship), that open participation sustains them, and that professional services (facilitation, interpretation, capacity building) are the business model.
+The VSATLAS wiki page argues that connected story worlds need three layers (story, interpretive, stewardship), that open participation sustains them, and that professional services (facilitation, interpretation, capacity building) are a key part of the value chain.
 
 The VSATLATARIUM does not replace any of this. It *realises* it in spatial form — one spatial form among several possible:
 

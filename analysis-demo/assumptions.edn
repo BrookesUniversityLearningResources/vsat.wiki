@@ -1,0 +1,146 @@
+{:title "VSAT value chain scenarios"
+ :description "Illustrative annual assumptions for comparing service-led, hybrid, and software-led value mixes."
+ :value-network
+ {:nodes
+  [{:id :open-platform
+    :label "Open platform"
+    :x 90
+    :y 120
+    :group :source}
+   {:id :enterprise-offer
+    :label "Enterprise offer"
+    :x 90
+    :y 250
+    :group :source}
+   {:id :paid-services
+    :label "Paid services"
+    :x 290
+    :y 120
+    :group :source}
+   {:id :team-revenue
+    :label "Team revenue"
+    :x 500
+    :y 70
+    :group :central}
+   {:id :local-stewards
+    :label "Partner stewards"
+    :x 500
+    :y 150
+    :group :capability}
+   {:id :local-facilitators
+    :label "Partner facilitators"
+    :x 500
+    :y 230
+    :group :capability}
+   {:id :sustained-installations
+    :label "Sustained installations"
+    :x 500
+    :y 310
+    :group :capability}
+   {:id :federated-network
+    :label "Federated network"
+    :x 760
+    :y 120
+    :group :network}
+   {:id :community-benefit
+    :label "Community benefit"
+    :x 760
+    :y 220
+    :group :public}
+   {:id :ecosystem-spillover
+    :label "Ecosystem spillover"
+    :x 760
+    :y 320
+    :group :public}]}
+ :scenarios
+ [{:model "Services-first open platform"
+   :comment "Open infrastructure plus paid support, facilitation, and consulting."
+   :organisations-engaged 8
+   :software-clients 0
+   :software-price 0
+   :software-cost-per-client 0
+   :support-clients 4
+   :support-price 6000
+   :support-cost-per-client 2500
+   :consulting-engagements 8
+   :consulting-fee 18000
+   :consulting-cost-per-engagement 9000
+   :fixed-operating-cost 70000
+   :stewards-trained 24
+   :active-facilitators 10
+   :sustained-installations 6
+   :federated-links 4
+   :value-flows
+   [{:from :open-platform :to :paid-services :weight 6}
+    {:from :open-platform :to :local-stewards :weight 5}
+    {:from :open-platform :to :ecosystem-spillover :weight 4}
+    {:from :paid-services :to :team-revenue :weight 6}
+    {:from :paid-services :to :local-stewards :weight 7}
+    {:from :paid-services :to :local-facilitators :weight 6}
+    {:from :local-stewards :to :sustained-installations :weight 6}
+    {:from :local-facilitators :to :community-benefit :weight 5}
+    {:from :sustained-installations :to :community-benefit :weight 6}
+    {:from :sustained-installations :to :federated-network :weight 4}
+    {:from :federated-network :to :ecosystem-spillover :weight 4}]}
+  {:model "Hybrid open core + enterprise"
+   :comment "Open core plus some enterprise contracts, with services still carrying much of the revenue."
+   :organisations-engaged 9
+   :software-clients 3
+   :software-price 22000
+   :software-cost-per-client 7000
+   :support-clients 4
+   :support-price 8000
+   :support-cost-per-client 3000
+   :consulting-engagements 5
+   :consulting-fee 16000
+   :consulting-cost-per-engagement 8000
+   :fixed-operating-cost 90000
+   :stewards-trained 18
+   :active-facilitators 8
+   :sustained-installations 5
+   :federated-links 3
+   :value-flows
+   [{:from :open-platform :to :paid-services :weight 5}
+    {:from :open-platform :to :enterprise-offer :weight 4}
+    {:from :open-platform :to :local-stewards :weight 4}
+    {:from :open-platform :to :ecosystem-spillover :weight 3}
+    {:from :enterprise-offer :to :team-revenue :weight 5}
+    {:from :paid-services :to :team-revenue :weight 4}
+    {:from :paid-services :to :local-stewards :weight 5}
+    {:from :paid-services :to :local-facilitators :weight 4}
+    {:from :local-stewards :to :sustained-installations :weight 5}
+    {:from :local-facilitators :to :community-benefit :weight 4}
+    {:from :sustained-installations :to :community-benefit :weight 5}
+    {:from :sustained-installations :to :federated-network :weight 3}
+    {:from :federated-network :to :ecosystem-spillover :weight 3}]}
+  {:model "Software-first enterprise"
+   :comment "Enterprise licensing and support dominate, with consulting as a smaller add-on."
+   :organisations-engaged 11
+   :software-clients 8
+   :software-price 30000
+   :software-cost-per-client 9000
+   :support-clients 6
+   :support-price 10000
+   :support-cost-per-client 3500
+   :consulting-engagements 2
+   :consulting-fee 12000
+   :consulting-cost-per-engagement 7000
+   :fixed-operating-cost 130000
+   :stewards-trained 9
+   :active-facilitators 4
+   :sustained-installations 3
+   :federated-links 1
+   :value-flows
+   [{:from :open-platform :to :enterprise-offer :weight 6}
+    {:from :open-platform :to :paid-services :weight 2}
+    {:from :open-platform :to :ecosystem-spillover :weight 1}
+    {:from :enterprise-offer :to :team-revenue :weight 9}
+    {:from :enterprise-offer :to :local-stewards :weight 2}
+    {:from :enterprise-offer :to :sustained-installations :weight 3}
+    {:from :paid-services :to :team-revenue :weight 2}
+    {:from :paid-services :to :local-facilitators :weight 1}
+    {:from :local-stewards :to :sustained-installations :weight 3}
+    {:from :local-facilitators :to :community-benefit :weight 2}
+    {:from :sustained-installations :to :community-benefit :weight 3}
+    {:from :sustained-installations :to :federated-network :weight 1}
+    {:from :federated-network :to :ecosystem-spillover :weight 1}]}]}
