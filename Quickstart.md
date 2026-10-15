@@ -2,8 +2,6 @@ A short guide to three newer VSAT features: **2D stories** (flat photos instead 
 
 Paths below are relative to your VSAT site, e.g. `/author/story/` means that path on whichever VSAT server you use.
 
-> **Which version?** This page describes the current development code. The production release is older: it has anthologies, but calls them **pilots** (at `/author/pilot`), with no edit or delete buttons, and it does not have 2D stories or the Remote yet. See [Anthologies on the current release](#anthologies-on-the-current-release) below.
-
 ---
 
 ## 1. 2D stories: no 360° camera needed
@@ -79,13 +77,3 @@ On the anthology's page, under **Stories**, drag story cards from **Available st
 
 - **Every anthology is public as soon as it's created, whatever its status.** The VSATLATARIUM lists all of them, newest first, and opens the newest by default. Status is a label for now, not a visibility setting.
 - Only published stories can be added.
-
-### Anthologies on the current release
-
-On the production release, anthologies are still called **pilots**:
-
-- The page is **`/author/pilot`**. It isn't linked from the menus, and **any signed-in user** can create pilots, not only stewards.
-- Stories are added one at a time with **Add a story…** and **Add**, instead of by dragging.
-- **There is no edit or delete button.** Please don't create test pilots there: anything you create is public straight away and can only be removed by a developer. Ask us if you need one changed or removed.
-
-These limits go away when the newer code is deployed.
